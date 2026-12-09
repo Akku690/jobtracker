@@ -1,0 +1,5 @@
+aws_region            = "us-east-1"
+database_username     = "jobtrackr_admin"
+database_password     = "change-this-to-a-generated-secret"
+allowed_http_cidrs    = ["203.0.113.10/32"]
+database_instance_class = "db.t4g.micro"
